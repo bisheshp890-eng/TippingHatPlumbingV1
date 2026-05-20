@@ -1,0 +1,6 @@
+{
+  "name": "Tipping Hat Plumbing, Heating & Electric",
+  "description": "High-converting, trustworthy and modern local plumbing, heating, cooling, and electrical service website for Denver, CO. Built with click-to-call, quote submissions, reviews, and interactive estimators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
